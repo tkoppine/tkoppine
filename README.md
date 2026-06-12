@@ -49,30 +49,6 @@ I am a Software Developer pursuing my Master's in Computer Science at Arizona St
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=tkoppine&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tkoppine&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=tkoppine&theme=tokyonight&hide_border=true" height="170"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tkoppine&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10"/>
-
-</div>
-
----
-
 ## Featured Projects
 
 | Project | Description | Stack |
