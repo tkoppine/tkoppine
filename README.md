@@ -45,7 +45,9 @@ I am a Software Developer pursuing my Master's in Computer Science at Arizona St
 
 **Databases**
 
-[![Databases](https://skillicons.dev/icons?i=postgres,neo4j,mongodb,redis&theme=dark)](https://skillicons.dev)
+[![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark)](https://skillicons.dev)
+
+`Neo4j` &nbsp; `Graph Databases`
 
 ---
 
