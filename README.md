@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Teja%20Naidu%20Koppineni&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Engineer%20%7C%20MSCS%20%40%20ASU&descAlignY=56&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Teja%20Naidu%20Koppineni&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%7C%20MSCS%20from%20ASU&descAlignY=56&descAlign=50" width="100%"/>
 
 <div align="center">
 
@@ -10,10 +10,11 @@
 
 ## About Me
 
-I am a software engineer pursuing my Master's in Computer Science at Arizona State University. I enjoy building backend services, distributed systems, and AI-powered applications end to end from designing the API to shipping it on the cloud. I care about writing clean, testable code, debugging problems down to the root cause, and continuously learning new tools and paradigms.
+I am a software engineer with a Master's in Computer Science from Arizona State University. I enjoy building backend services, distributed systems, and AI-powered applications end to end from designing the API to shipping it on the cloud. I care about writing clean, testable code, debugging problems down to the root cause, and continuously learning new tools and paradigms.
 
-- Graduate student at **Arizona State University** (MSCS)
-- Currently exploring **AI agents, RAG systems, and the MCP protocol**
+- **MSCS** from Arizona State University
+- Currently working as a **Software Engineer**
+- Exploring **AI agents, RAG systems, and the MCP protocol**
 - Comfortable across **Java, Python, and C++** with a strong focus on backend and cloud
 - Portfolio: [tkoppine.github.io/my-portfolio](https://tkoppine.github.io/my-portfolio/)
 - Email: [tkoppine@asu.edu](mailto:tkoppine@asu.edu)
