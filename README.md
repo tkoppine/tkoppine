@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Teja%20Naidu%20Koppineni&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20MSCS%20%40%20ASU&descAlignY=56&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Teja%20Naidu%20Koppineni&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Engineer%20%7C%20MSCS%20%40%20ASU&descAlignY=56&descAlign=50" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Building+full-stack+microservices+%F0%9F%9A%80;Designing+AI+agents+and+RAG+pipelines+%F0%9F%A4%96;Java+Spring+Boot+%7C+FastAPI+%7C+Kafka;Open+to+Software+Engineering+roles+%F0%9F%91%8B)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Building+backend+services+and+microservices;Designing+AI+agents%2C+RAG+pipelines%2C+and+MCP+tools;Java+%7C+Python+%7C+C%2B%2B+%7C+Spring+Boot+%7C+FastAPI;Curious+engineer+who+loves+to+deep+dive)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,44 +10,63 @@
 
 ## About Me
 
-I am a Software Developer pursuing my Master's in Computer Science at Arizona State University. I build full-stack systems, distributed microservices, and AI-powered applications. My work spans backend API design, cloud deployments, and machine learning pipelines.
+I am a software engineer pursuing my Master's in Computer Science at Arizona State University. I enjoy building backend services, distributed systems, and AI-powered applications end to end from designing the API to shipping it on the cloud. I care about writing clean, testable code, debugging problems down to the root cause, and continuously learning new tools and paradigms.
 
 - Graduate student at **Arizona State University** (MSCS)
-- Focused on **AI agents, RAG systems, and microservices**
+- Currently exploring **AI agents, RAG systems, and the MCP protocol**
+- Comfortable across **Java, Python, and C++** with a strong focus on backend and cloud
 - Portfolio: [tkoppine.github.io/my-portfolio](https://tkoppine.github.io/my-portfolio/)
 - Email: [tkoppine@asu.edu](mailto:tkoppine@asu.edu)
 
 ---
 
-## Tech Stack
+## What I Work With
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=java,python,typescript,javascript,scala,bash&theme=dark)](https://skillicons.dev)
+`Java` &nbsp; `Python` &nbsp; `C++` &nbsp; `JavaScript`
 
-**Backend**
+**Backend and Frameworks**
 
-[![Backend](https://skillicons.dev/icons?i=spring,fastapi,flask&theme=dark)](https://skillicons.dev)
-
-`Apache Kafka` &nbsp; `Microservices` &nbsp; `REST APIs` &nbsp; `gRPC`
+`Spring Boot` &nbsp; `FastAPI` &nbsp; `Flask` &nbsp; `REST APIs` &nbsp; `Microservices`
 
 **Frontend**
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark)](https://skillicons.dev)
-
-**AI and Machine Learning**
-
-`LangChain` &nbsp; `RAG (Retrieval Augmented Generation)` &nbsp; `MCP Agents` &nbsp; `OpenAI API` &nbsp; `Computer Vision` &nbsp; `Face Recognition`
-
-**Cloud and DevOps**
-
-[![Cloud](https://skillicons.dev/icons?i=aws,docker,terraform,ansible,gitlab&theme=dark)](https://skillicons.dev)
+`React` &nbsp; `JavaScript`
 
 **Databases**
 
-[![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark)](https://skillicons.dev)
+`PostgreSQL` &nbsp; `MySQL`
 
-`Neo4j` &nbsp; `Graph Databases`
+**Messaging and Streaming**
+
+`Apache Kafka`
+
+**Cloud, DevOps and Tooling**
+
+`AWS` &nbsp; `Docker` &nbsp; `Kubernetes` &nbsp; `Jenkins` &nbsp; `GitHub` &nbsp; `GitLab` &nbsp; `Linux`
+
+**Testing**
+
+`JUnit` &nbsp; `PyUnit` &nbsp; `Debugging`
+
+**AI and Agents**
+
+`AI Fundamentals` &nbsp; `RAG (Retrieval Augmented Generation)` &nbsp; `AI Agents` &nbsp; `MCP (Model Context Protocol)`
+
+**Editors and AI Tooling**
+
+`VS Code` &nbsp; `Claude Code`
+
+---
+
+## How I Work
+
+- **Problem solving and deep dives** — I take the time to understand a problem from first principles before jumping to a fix.
+- **Debugging mindset** — I chase root causes rather than papering over symptoms.
+- **Agile principles** — Comfortable working in iterative cycles, breaking work into small, shippable pieces.
+- **Communication** — Clear written and verbal communication with teammates, reviewers, and non-technical stakeholders.
+- **Always learning** — I pick up new languages, frameworks, and tools quickly and enjoy exploring emerging areas like AI agents and MCP.
 
 ---
 
@@ -55,12 +74,11 @@ I am a Software Developer pursuing my Master's in Computer Science at Arizona St
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [full-stack-kafka](https://github.com/tkoppine/full-stack-kafka) | Microservices with FastAPI, Kafka, and PostgreSQL. Covers unit, integration, and system tests. | Python, FastAPI, Kafka, PostgreSQL |
-| [rag_mcp_agent](https://github.com/tkoppine/rag_mcp_agent) | AI agent built with RAG and the MCP protocol for document retrieval and reasoning | Python, LangChain, MCP |
-| [codehere_platform](https://github.com/tkoppine/codehere_platform) | Full-stack coding practice platform with code execution and automated submission grading | Java, Spring Boot, React |
-| [AI-Powered-Face-Recognition-on-AWS](https://github.com/tkoppine/AI-Powered-Face-Recognition-on-AWS) | Face recognition pipeline deployed on AWS using Rekognition and Lambda | Python, AWS Rekognition |
-| [NYC-Taxi-Graph-Analytics-Engine](https://github.com/tkoppine/NYC-Taxi-Graph-Analytics-Engine) | Graph-based analytics engine on NYC taxi data using Neo4j | Python, Neo4j, Graph DB |
-| [ArXiv-Research-Assistant](https://github.com/tkoppine/ArXiv-Research-Assistant) | AI assistant that searches and summarizes research papers from ArXiv | Python, LangChain, OpenAI |
+| [full-stack-kafka](https://github.com/tkoppine/full-stack-kafka) | Microservices built with FastAPI, Kafka, and PostgreSQL. Covers unit, integration, and system tests. | Python, FastAPI, Kafka, PostgreSQL |
+| [rag_mcp_agent](https://github.com/tkoppine/rag_mcp_agent) | An AI agent built with RAG and the MCP protocol for document retrieval and reasoning. | Python, RAG, MCP |
+| [codehere_platform](https://github.com/tkoppine/codehere_platform) | Full-stack coding practice platform with code execution and automated submission grading. | Java, Spring Boot, React |
+| [AI-Powered-Face-Recognition-on-AWS](https://github.com/tkoppine/AI-Powered-Face-Recognition-on-AWS) | Face recognition pipeline deployed on AWS using Rekognition and Lambda. | Python, AWS |
+| [ArXiv-Research-Assistant](https://github.com/tkoppine/ArXiv-Research-Assistant) | AI assistant that searches and summarizes research papers from ArXiv. | Python, RAG |
 
 ---
 
